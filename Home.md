@@ -1,17 +1,17 @@
 # Single Image Deraining Methods
 # Filter based methods
 
-Guided image filtering (ECCV2010), He et al. [Project] [PDF] [Code]
+* 1. Guided image filtering (ECCV2010), He et al. [Project] [PDF] [Code]
 
-Removing rain and snow in a single image using guided filter (CSAE2012), Xu et al. [PDF]
+* 1. Removing rain and snow in a single image using guided filter (CSAE2012), Xu et al. [PDF]
 
-An improved guidance image based method to remove rain and snow in a single image (CIS2012), Xu et al. [PDF]
+* 1. An improved guidance image based method to remove rain and snow in a single image (CIS2012), Xu et al. [PDF]
 
-Single-image deraining using an adaptive nonlocal means filter (ICIP2013), Kim et al. [PDF]
+* 1. Single-image deraining using an adaptive nonlocal means filter (ICIP2013), Kim et al. [PDF]
 
-Single-image-based rain and snow removal using multi-guided filter (NIPS2013), Zheng et al. [PDF]
+* 1. Single-image-based rain and snow removal using multi-guided filter (NIPS2013), Zheng et al. [PDF]
 
-Single image rain and snow removal via guided L0 smoothing filter (Multimedia Tools and Application2016), Ding et al. [PDF]
+* 1. Single image rain and snow removal via guided L0 smoothing filter (Multimedia Tools and Application2016), Ding et al. [PDF]
 
 # Prior based methods
 
