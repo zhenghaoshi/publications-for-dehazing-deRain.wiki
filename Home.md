@@ -17,7 +17,7 @@
 * NYU Depth Dataset V2 [[paper](https://cs.nyu.edu/~silberman/papers/indoor_seg_support.pdf)][[dataset](https://cs.nyu.edu/~silberman/datasets/nyu_depth_v2.html)]
 ## 1.2 Papers
 ### 2020
-* Zhenghao Shi,Yaning Feng , Minghua Zhao, Erhu Zhang, Lifeng He, Normalized Gamma Transformation Based Contrast Limited Adaptive Histogram Equalization with Color Correction for Sand-Dust Image Enhancement. IET Image Processing. 14(4):747 -756, 2020 [[paper](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9037534)][code]
+* Zhenghao Shi,Yaning Feng , Minghua Zhao, Erhu Zhang, Lifeng He, Normalized Gamma Transformation Based Contrast Limited Adaptive Histogram Equalization with Color Correction for Sand-Dust Image Enhancement. IET Image Processing. 14(4):747 -756, 2020 [[paper](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9037534)][[code](https://github.com/zhenghaoshi/sand-dust-image-enhancing-with-CLEHE-LAB)]
 * Sourya et al, Fast Deep Multi-patch Hierarchical Network for Nonhomogeneous Image Dehazing [paper][code]
 * Dong et al, Multi-Scale Boosted Dehazing Network with Dense Feature Fusion. (CVPR) [paper][code]
 * Li et al, Learning to Dehaze From Realistic Scene with A Fast Physics Based Dehazing Network. [paper][code]
