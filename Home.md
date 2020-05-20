@@ -1,6 +1,6 @@
 # 1 Dehazing Research
 ## 1.1 Datasets
-* KITTI [paper][dataset]
+* KITTI [[paper](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=4550695&tag=1)][dataset]
 * RESIDE [paper][dataset]
 * SceneNet [paper][dataset]
 * I-HAZE [paper][dataset]
