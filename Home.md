@@ -83,10 +83,8 @@
 * Wei, Yanyan et al. A Coarse-to-Fine Multi-stream Hybrid Deraining Network for Single Image Deraining. (2019 ICDM) [[paper](https://arxiv.org/ftp/arxiv/papers/1908/1908.10521.pdf)][code]
 * Wang, Hong et al. A Survey on Rain Removal from Video and Single Image. (2019 Arxiv) [[paper](https://arxiv.org/pdf/1909.08326.pdf)][[code](https://github.com/hongwang01/Video-and-Single-Image-Deraining)]
 * Wang, Guoqing et al. ERL-Net: Entangled Representation Learning for Single Image De-Raining. (2019 ICCV) [[paper](http://openaccess.thecvf.com/content_ICCV_2019/papers/Wang_ERL-Net_Entangled_Representation_Learning_for_Single_Image_De-Raining_ICCV_2019_paper.pdf)][[code](https://github.com/RobinCSIRO/ERL-Net-for-Single-Image-Deraining)]
-
 * Yang, Youzhao et al. Single Image Deraining via Recurrent Hierarchy and Enhancement Network. (2019 ACM'MM) [[paper](https://dl.acm.org/doi/10.1145/3343031.3351149#URLTOKEN#)][[code](https://github.com/nnUyi/ReHEN)]
 * Wang, Zheng et al. DTDN: Dual-task De-raining Network. (2019 ACM'MM) [[paper](https://dl.acm.org/doi/pdf/10.1145/3343031.3350945)][code]
-
 * Yu, Weijiang et al. Gradual Network for Single Image De-raining. (2019 ACM'MM) [[paper](https://dl.acm.org/doi/pdf/10.1145/3343031.3350883)][code]
 * Wang, Yinglong et al. An Effective Two-Branch Model-Based Deep Network for Single Image Deraining. (2019 Arxiv) [[paper](https://arxiv.org/pdf/1905.05404.pdf)][code]
 * Yang, Youzhao el al. Single Image Deraining using a Recurrent Multi-scale Aggregation and Enhancement Network. (2019 ICME) [[paper](https://github.com/nnUyi/ReMAEN/tree/master/paper)][[code](https://github.com/nnUyi/ReMAEN)]
@@ -101,63 +99,16 @@
 * Zhu, Hongyuan et al. RR-GAN: Single Image Rain Removal Without Paired Information. (2019 AAAI) [[paper](http://vijaychan.github.io/Publications/2019_derain.pdf)][code]
 * Fu, Xueyang et al. Lightweight Pyramid Networks for Image Deraining. (2019 TNNLS) [[paper](https://arxiv.org/pdf/1805.06173.pdf)][[code](https://xueyangfu.github.io/projects/LPNet.html)]
 ### 2018
-* QS Priors [paper][code][web]
+*Chen et. al. Gated Context Aggregation Network for Image Dehazing and Deraining. (2018 WACV) [[paper](https://arxiv.org/pdf/1811.08747.pdf)][[code](https://github.com/cddlyf/GCANet)]
+* Pu, Jinchuan et al. Removing rain based on a Cycle Generative Adversarial Network. (2018 ICIEA) [[paper](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8397790&tag=1)][code]
+* Li, Xia et al. Recurrent Squeeze-and-Excitation Context Aggregation Net for Single Image Deraining. (2018 ECCV) [[paper](https://arxiv.org/pdf/1807.05698.pdf)][[code](https://xialipku.github.io/RESCAN/)]
+* Fan, Zhiwen et al. Residual-Guide Feature Fusion Network for Single Image Deraining. (2018 ACM'MM) [[paper](https://arxiv.org/pdf/1804.07493.pdf)][code]
+*Li, Guanbin et al. Non-locally Enhanced Encoder-Decoder Network for Single Image De-raining. (2018 ACM'MM) [[paper](https://arxiv.org/pdf/1808.01491.pdf)][[code](https://github.com/AlexHex7/NLEDN)]
+*Pan, Jinshan et al. Learning Dual Convolutional Neural Networks for Low-Level Vision. (2018 CVPR) [[paper](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8578422)][code]
+* Qian, Rui et al. Attentive Generative Adversarial Network for Raindrop Removal from a Single Image. (2018 CVPR) (tips: this research focuses on reducing the effets form the adherent rain drops instead of rain streaks removal) [[paper](https://arxiv.org/pdf/1711.10098.pdf)][[code](https://github.com/rui1996/DeRaindrop)]
+*Zhang, He et al. Density-aware Single Image De-raining using a Multi-stream Dense Network. (2018 CVPR) [[paper](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8578177)][[code](https://github.com/hezhangsprinter/DID-MDN)]
 
-* Wang et al. Rain Removal By Image Quasi-Sparsity Priors. (2018 Arxiv)
-* Linear model [paper][code][web]
-
-* Wang et al. Removing rain streaks by a linear model. (2018 Arxiv)
-* Kernel Guided CNN [paper][code][web]
-
-* Deng et al. Rain Streak Removal for Single Image via Kernel Guided CNN. (2018 Arxiv)
-* Physics-Based GAM [paper][code][web]
-
-* Pan, Jinshan et al. Physics-Based Generative Adversarial Models for Image Restoration and Beyond. (2018 Arxiv)
-* Self-supervised Constraints [paper][code][paper]
-
-* Jin et al. Unsupervised Single Image Deraining with Self-supervised Constraints. (2018 Arxiv)
-* SRSE-Net [paper][code][web]
-
-* Ye et al. Self-Refining Deep Symmetry Enhanced Network for Rain Removal. (2018 Arxiv)
-* Tree-Structured Fusion Model [paper][code][web]
-
-* Fu, Xueyang et. al. A Deep Tree-Structured Fusion Model for Single Image Deraining. (2018 Arxiv)
-* Deep DCNet [paper][code] [web1] [web2]
-
-* Li, Siyuan et al. Fast Single Image Rain Removal via a Deep Decomposition-Composition Network. (ArXiv2018)
-* SFARL Model [paper][code][web]
-
-* Ren, Dongwei et al. Simultaneous Fidelity and Regularization Learning for Image Restoration. (ArXiv2018)
-* GCAN [paper][code][web]
-
-* Chen et. al. Gated Context Aggregation Network for Image Dehazing and Deraining. (2018 WACV)
-* Cycle-GAN [paper][code][web]
-
-* Pu, Jinchuan et al. Removing rain based on a Cycle Generative Adversarial Network. (2018 ICIEA)
-* RESCAN [paper][code][web]
-
-* Li, Xia et al. Recurrent Squeeze-and-Excitation Context Aggregation Net for Single Image Deraining. (2018 ECCV)
-* RGFFN [paper][code][web]
-
-* Fan, Zhiwen et al. Residual-Guide Feature Fusion Network for Single Image Deraining. (2018 ACM'MM)
-* NLEDN [paper][code][web]
-
-* Li, Guanbin et al. Non-locally Enhanced Encoder-Decoder Network for Single Image De-raining. (2018 ACM'MM)
-* DualCNN [paper][code][web]
-
-* Pan, Jinshan et al. Learning Dual Convolutional Neural Networks for Low-Level Vision. (2018 CVPR)
-* Attentive GAN [paper][code][web][project] [reimplement code]
-
-* Qian, Rui et al. Attentive Generative Adversarial Network for Raindrop Removal from a Single Image. (2018 CVPR) (tips: this research focuses on reducing the effets form the adherent rain drops instead of rain streaks removal)
-* DID-MDN [paper][code][web]
-
-* Zhang, He et al. Density-aware Single Image De-raining using a Multi-stream Dense Network. (2018 CVPR)
-* Directional global sparse model [paper] [code][web]
-
-* Deng, Liangjian et al. A directional global sparse model for single image rain removal. (2018 AMM)
-* Gradient domain [paper][code][web]
-
-* Du, Shuangli et al. Single image deraining via decorrelating the rain streaks and background scene in gradient domain. (2018 PR)
+* Du, Shuangli et al. Single image deraining via decorrelating the rain streaks and background scene in gradient domain. (2018 PR) [[paper](https://www.sciencedirect.com/science/article/pii/S0031320318300700)][code]
 ### 2017
 * ID_CGAN [paper][code] [web]
 
