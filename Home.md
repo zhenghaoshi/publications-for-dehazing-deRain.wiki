@@ -8,7 +8,7 @@
 * D-HAZY [paper][dataset]
 * Middlebury [paper][dataset]
 * NYU Depth Dataset V2 [paper][dataset]
-## 2.2 Papers
+## 1.2 Papers
 ### 2020
 * Sourya et al, Fast Deep Multi-patch Hierarchical Network for Nonhomogeneous Image Dehazing [paper][code]
 * Dong et al, Multi-Scale Boosted Dehazing Network with Dense Feature Fusion. (CVPR) [paper][code]
@@ -43,157 +43,244 @@
 * Ren et al, A fast single image haze removal algorithm using color attenuation prior. (TIP) [paper][code]
 * He et al, Single Image Haze Removal Using Dark Channel Prior. (CVPR) [paper][code]
 
-# DeRain Research
+# 2 DeRain Research
+## 2.1 Single Image Deraining
+### 2.1.1 Datasets
+### 2.1.1.1 Synthetic Datasets
+* Rain12 [paper] [dataset] (2016 CVPR)
+* Rain100L_old_version [paper][dataset](2017 CVPR)
+* Rain100L_new_version [paper][dataset]
+* Rain100H_old_version [paper][dataset](2017 CVPR)
+* Rain100H_new_version [paper][dataset]
+* Rain800 [paper][dataset] (2017 Arxiv)
+* Rain1200 [paper][dataset] (2018 CVPR)
+* Rain1400 [paper][dataset] (2017 CVPR)
+* Heavy Rain Dataset [paper][dataset] (2019 CVPR)
+### 2.1.1.2 Real-world Datasets
+* Practical_by_Yang [paper][dataset] (2017 CVPR)
+* Practica_by_Zhang [paper][dataset] (2017 Arxiv)
+* Real-world Paired Rain Dataset [paper][dataset] (2019 CVPR)
+## 2.1.2 Papers
+### 2020
+* CVID [paper][code][web]
+* Du, Yingjun etc. Conditional Variational Image Deraining. (2020 TIP)
 
-## 2020
+* MSPFN [paper][code][web]
+* Jiang Kui et al. Multi-Scale Progressive Fusion Network for Single Image Deraining. (2020 CVPR)
 
-## 2019
-* Unsupervised single image deraining with self-supervised constraints (ICIP2019), Jin et al [PDF]
+* Physical Model Guided ID [paper][code][web]
+* Cong Wang et al. Physical Model Guided Deep Image Deraining. (2020 ICME)
+* RDDAN [paper][code][website]
 
-* Progressive image deraining networks: A better and simpler baseline (CVPR2019), Ren et al [PDF] [Code]
+* Yang, Youzhao et al. RDDAN: A Residual Dense Dilated Aggregated Network for Single Image Deraining. (2020 ICME)
+* DiG-CoM [paper][code][website]
 
-* Spatial attentive single-image deraining with a high quality real rain dataset (CVPR2019), Wang et al [Project] [PDF] [Code]
+* Ran, Wu; Yang, Youzhao et al. Single Image Rain Removal Boosting via Directional Gradient. (2020 ICME)
+* VID [paper][code][web]
 
-* Lightweight pyramid networks for image deraining (TNNLS2019), Fu et al [PDF] [Code]
+* Xu, Jun et al. Variational Image Deraining. (2020 WACV)
+* CMGD [paper][code][web]
 
-* Joint rain detection and removal from a single image with contextualized deep networks (TPAMI2019), Yang et al [PDF] [Code]
+* Rajeev Yasarla et al. Confidence Measure Guided Single Image De-Raining. (2020 TIP)
+### 2019
+* Survey [paper][code][web]
 
-* Fastderain: A novel video rain streak removal method using directional gradient priors (TIP2019), Jiang et al [PDF] [Code]
-## 2018
+* Yang, Wenhan et al. Single Image Deraining: From Model-Based to Data-Driven and Beyond. (2019 TPAMI)
+* RWL [paper][code][web]
 
-* Single image deraining via decorrelating the rain streaks and background scene in gradient domain (PR2018)， Du et al [PDF]
+* Yang, Wenhan et al. Scale-Free Single Image Deraining Via VisibilityEnhanced Recurrent Wavelet Learning. (2019 TIP)
+* DPRDN [paper][code][web]
 
-* Attentive generative adversarial network for raindrop removal from a single image (CVPR2018), Qian et al [Project] [PDF]
+* Wei, Yanyan et al. A Coarse-to-Fine Multi-stream Hybrid Deraining Network for Single Image Deraining. (2019 ICDM)
+* Survey [paper][code][web]
 
-* Residual guide feature fusion network for single image deraining (ACMMM2018), Fan et al. [Project] [PDF]
+* Wang, Hong et al. A Survey on Rain Removal from Video and Single Image. (2019 Arxiv)
+* ERL-Net [paper][code][web]
 
-* Fast single image rain removal via a deep decomposition-composition network (Arxiv2018), Li et al [Project]) [PDF] [Code]
+* Wang, Guoqing et al. ERL-Net: Entangled Representation Learning for Single Image De-Raining. (2019 ICCV)
+* ReHEN [paper][code][web]
 
-* Density-aware single image de-raining using a multi-stream dense network (CVPR2018), Zhang et al [PDF] [Code]
+* Yang, Youzhao et al. Single Image Deraining via Recurrent Hierarchy and Enhancement Network. (2019 ACM'MM)
+* DTDN [paper][code][web]
 
-* Recurrent squeeze-and-excitation context aggregation net for single image deraining (ECCV2018), Li et al. [PDF] [Code]
+* Wang, Zheng et al. DTDN: Dual-task De-raining Network. (2019 ACM'MM)
+* GraNet [paper][code][web]
 
-* Rain streak removal for single image via kernel guided cnn (Arxiv2018), Wang et al [PDF]
+* Yu, Weijiang et al. Gradual Network for Single Image De-raining. (2019 ACM'MM)
+* AMPE-Net [paper][code][web]
 
-* Physics-based generative adversarial models for image restoration and beyond (Arxiv2018), Pan et al [PDF]
+* Wang, Yinglong et al. An Effective Two-Branch Model-Based Deep Network for Single Image Deraining. (2019 Arxiv)
+* ReMAEN [paper][code][web]
 
-* Learning dual convolutional neural networks for low-level vision (CVPR2018), Pan et al [Project] [PDF] [Code]
+* Yang, Youzhao el al. Single Image Deraining using a Recurrent Multi-scale Aggregation and Enhancement Network. (2019 ICME)
+* Rain Wiper [paper][code][web]
 
-* Non-locally enhanced encoder-decoder network for single image de-raining (ACMMM2018), Li et al [PDF] [Code]
+* Liang, Xiwen et al. Rain Wiper: An Incremental Randomly Wired Network for Single Image Deraining. (2019 PG)
+* Dual-ResNet [paper][code][web]
 
-* A directional global sparse model for single image rain removal (AMM2018), Deng et al [PDF] [Code]
+* Liu, Xing et al. Dual Residual Networks Leveraging the Potential of Paired Operations for Image Restoration. (2019 CVPR)
+* Heavy Rain Image Restoration [paper][code][dataset][web]
 
-* Video rain streak removal by multiscale convolutional sparse coding (CVPR2018), Li et al [Project] [PDF] [Code]
+* Li, Ruoteng et al. Heavy Rain Image Restoration: Integrating Physics Model and Conditional Adversarial Learning. (2019 CVPR)
+* SPANet [paper][code][web][dataset]
 
-* Robust video content alignment and compensation for rain removal in a cnn framework (CVPR2018), Chen et al [PDF] [Code]
+* Wang, Tianyu et al. Spatial Attentive Single-Image Deraining with a High Quality Real Rain Dataset. (2019 CVPR)
+* Comprehensive Benchmark Analysis [paper][code][dataset]
 
-* Erase or fill? deep joint recurrent rain removal and reconstruction in videos (CVPR2018), Liu et al. [Project][PDF] [Code]
+* Li, Siyuan et al. Single Image Deraining: A Comprehensive Benchmark Analysis. (2019 CVPR)
+* DAF-Net [paper][code][web]
 
-* D3R-Net: dynamic routing residue recurrent network for video rain removal (TIP2018), Liu et al. [PDF]
+* Hu, Xiaowei et al. Depth-attentional Features for Single-image Rain Removal. (2019 CVPR)
+* Semi-supervised Transfer Learning [paper][code][web]
 
+* Wei, Wei et al. Semi-supervised Transfer Learning for Image Rain Removal. (2019 CVPR)
+* PReNet [paper][code][web]
 
-### Joint Model-driven and Data-driven
+* Ren, Dongwei et al. Progressive Image Deraining Networks: A Better and Simpler Baseline. (2019 CVPR)
+* UMRL-using-Cycle-Spinning [paper][code][web]
 
-* Deep Layer Prior Optimization for Single Image Rain Streaks Removal (ICASSP2018), Liu et al [PDF]
+* Rajeev Yasarla et al. Uncertainty Guided Multi-Scale Residual Learning-using a Cycle Spinning CNN for Single Image De-Raining. (2019 CVPR)
+* RR-GAN [paper][code][web]
 
-* Learning bilevel layer priors for single image rain streaks removal (SP Letters 2018), Mu et al [PDF]
+* Zhu, Hongyuan et al. RR-GAN: Single Image Rain Removal Without Paired Information. (2019 AAAI)
+* LPNet [paper][code][web]
 
-* Semi-supervised transfer learning for image rain removal (CVPR2019), Wei et al [PDF] [Code]
+* Fu, Xueyang et al. Lightweight Pyramid Networks for Image Deraining. (2019 TNNLS)
+* Morphological Networks [paper][code][web]
 
-## 2017
-* Clearing the skies: A deep network architecture for single-image rain streaks removal (TIP2017), Fu et al. [Project] [PDF] [Code]
-* Removing rain from single images via a deep detail network (CVPR2017), Fu et al. [Project] [PDF] [Code]
+* Mondal et al. Morphological Networks for Image De-raining. (2019 Arxiv)
+### 2018
+* QS Priors [paper][code][web]
 
-* Image de-raining using a conditional generative adversarial network (Arxiv2017), Zhang et al [PDF] [Code]
+* Wang et al. Rain Removal By Image Quasi-Sparsity Priors. (2018 Arxiv)
+* Linear model [paper][code][web]
 
-* Deep joint rain detection and removal from a single image (CVPR2017), Yang et al.[Project] [PDF] [Code]
+* Wang et al. Removing rain streaks by a linear model. (2018 Arxiv)
+* Kernel Guided CNN [paper][code][web]
 
-* Single image rain streak decomposition using layer priors (TIP2017), Li et al [PDF]
+* Deng et al. Rain Streak Removal for Single Image via Kernel Guided CNN. (2018 Arxiv)
+* Physics-Based GAM [paper][code][web]
 
-* Error-optimized dparse representation for single image rain removal (IEEE TIE2017), Chen et al [PDF]
+* Pan, Jinshan et al. Physics-Based Generative Adversarial Models for Image Restoration and Beyond. (2018 Arxiv)
+* Self-supervised Constraints [paper][code][paper]
 
-* A hierarchical approach for rain or snow removing in a single color image (TIP2017), Wang et al. [PDF]
+* Jin et al. Unsupervised Single Image Deraining with Self-supervised Constraints. (2018 Arxiv)
+* SRSE-Net [paper][code][web]
 
-* Joint bi-layer optimization for single-image rain streak removal (ICCV2017), Zhu et al. [PDF]
+* Ye et al. Self-Refining Deep Symmetry Enhanced Network for Rain Removal. (2018 Arxiv)
+* Tree-Structured Fusion Model [paper][code][web]
 
-* Convolutional sparse and low-rank codingbased rain streak removal (WCACV2017), Zhang et al [PDF]
+* Fu, Xueyang et. al. A Deep Tree-Structured Fusion Model for Single Image Deraining. (2018 Arxiv)
+* Deep DCNet [paper][code] [web1] [web2]
 
-* Joint convolutional analysis and synthesis sparse representation for single image layer separation (CVPR2017), Gu et al [PDF] [Code]
+* Li, Siyuan et al. Fast Single Image Rain Removal via a Deep Decomposition-Composition Network. (ArXiv2018)
+* SFARL Model [paper][code][web]
 
-* Video desnowing and deraining based on matrix decomposition (CVPR2017), Ren et al [PDF] [Code]
+* Ren, Dongwei et al. Simultaneous Fidelity and Regularization Learning for Image Restoration. (ArXiv2018)
+* GCAN [paper][code][web]
 
-* A novel tensor-based video rain streaks removal approach via utilizing discriminatively intrinsic priors (CVPR2017), Jiang et al [PDF]
+* Chen et. al. Gated Context Aggregation Network for Image Dehazing and Deraining. (2018 WACV)
+* Cycle-GAN [paper][code][web]
 
-* Should We encode rain streaks in video as deterministic or stochastic? (ICCV2017), Wei et al [PDF] [Code]
+* Pu, Jinchuan et al. Removing rain based on a Cycle Generative Adversarial Network. (2018 ICIEA)
+* RESCAN [paper][code][web]
 
-## before 2017
-### filtering based
-* Guided image filtering (ECCV2010), He et al. [Project] [PDF] [Code]
+* Li, Xia et al. Recurrent Squeeze-and-Excitation Context Aggregation Net for Single Image Deraining. (2018 ECCV)
+* RGFFN [paper][code][web]
 
-* Removing rain and snow in a single image using guided filter (CSAE2012), Xu et al. [PDF]
+* Fan, Zhiwen et al. Residual-Guide Feature Fusion Network for Single Image Deraining. (2018 ACM'MM)
+* NLEDN [paper][code][web]
 
-* An improved guidance image based method to remove rain and snow in a single image (CIS2012), Xu et al. [PDF]
+* Li, Guanbin et al. Non-locally Enhanced Encoder-Decoder Network for Single Image De-raining. (2018 ACM'MM)
+* DualCNN [paper][code][web]
 
-* Single-image deraining using an adaptive nonlocal means filter (ICIP2013), Kim et al. [PDF]
+* Pan, Jinshan et al. Learning Dual Convolutional Neural Networks for Low-Level Vision. (2018 CVPR)
+* Attentive GAN [paper][code][web][project] [reimplement code]
 
-* Single-image-based rain and snow removal using multi-guided filter (NIPS2013), Zheng et al. [PDF]
+* Qian, Rui et al. Attentive Generative Adversarial Network for Raindrop Removal from a Single Image. (2018 CVPR) (tips: this research focuses on reducing the effets form the adherent rain drops instead of rain streaks removal)
+* DID-MDN [paper][code][web]
 
-* Single image rain and snow removal via guided L0 smoothing filter (Multimedia Tools and Application2016), Ding et al. [PDF]
+* Zhang, He et al. Density-aware Single Image De-raining using a Multi-stream Dense Network. (2018 CVPR)
+* Directional global sparse model [paper] [code][web]
 
-### Prior based methods
+* Deng, Liangjian et al. A directional global sparse model for single image rain removal. (2018 AMM)
+* Gradient domain [paper][code][web]
 
-* Automatic single-image-based rain streaks removal via image decomposition (TIP2012), Kang et al [PDF] [Code]
+* Du, Shuangli et al. Single image deraining via decorrelating the rain streaks and background scene in gradient domain. (2018 PR)
+### 2017
+* ID_CGAN [paper][code] [web]
 
-* Self-learning-based rain streak removal for image/video (ISCS2012), Kang et al. [PDF]
+* Zhang, He et al. Image De-raining Using a Conditional Generative Adversarial Network. (2017 Arxiv)
+* Transformed Low-Rank Model [paper][code][web]
 
-* Single-frame-based rain removal via image decomposition (ICA2013), Fu et al. [PDF]
+* Chang, Yi et al. Transformed Low-Rank Model for Line Pattern Noise Removal. (2017 ICCV)
+* JBO [paper][code][web]
 
-* Exploiting image structural similarity for single image rain removal (ICIP2014), Sun et al. [PDF]
+* Wei, Wei et al. Joint Bi-layer Optimization for Single-image Rain Streak Removal. (2017 ICCV)
+* JCAS [paper][code][web]
 
-* Visual depth guided color image rain streaks removal using sparse coding (TCSVT2014), Chen et al [PDF]
+* Gu, Shuhang et al. Joint Convolutional Analysis and Synthesis Sparse Representation for Single Image Layer Separation. (2017 ICCV)
+* DDN [paper] [code][web]
 
-* Removing rain from a single image via discriminative sparse coding (ICCV2015), Luo et al [PDF] [Code]
+* Fu, Xueyang et al. Removing rain from single images via a deep detail network. (2017 CVPR)
+* JORDER [paper] [code][web]
 
-* Rain streak removal using layer priors (CVPR2016), Li et al [PDF] [Code]
+* Yang, Wenhan et al. Deep joint rain detection and removal from a single image. (2017 CVPR)
+* Hierarchical Approach [paper][code][web]
 
-###  Deep Learning
+* Wang, Yinglong et al. A Hierarchical Approach for Rain or Snow Removing in a Single Color Image. (2017 TIP)
+* Clearing The Skies [paper][code][web]
 
-* Restoring an image taken through a window covered with dirt or rain (ICCV2013), Eigen et al. [Project] [PDF] [Code]
+* Fu, Xueyang et al. Clearing the skies: A deep network architecture for single-image rain removal. (2017 TIP)
+* Error-optimized Sparse Representation [paper][code][web]
 
-## Video Deraining Methods
-### Time Domain
+* Chen, Bohao et al. Error-optimized sparse representation for single image rain removal. (2017 TIE)
+### before 2017
+* LP(GMM) (2016 CVPR, 2017 TIP)
 
-* Detection and removal of rain from videos (CVPR2004), Garg et al [Project][PDF]
+* Li, Yu et al. Rain streak removal using layer priors. [paper][code][web]
+* Li, Yu et al. Single Image Rain Streak Decomposition Using Layer Priors. [paper] [dataset][web]
+* DSC [paper][code][web]
 
-* When does camera see rain? (ICCV2005), Garg et al [Project][PDF]
+* Luo, Yu et al. Removing rain from a single image via discriminative sparse coding. (2015 ICCV)
+* Window Covered [paper][code][web]
 
-* Rain removal using kalman filter in video (ICSMA2008), Park et al [PDF]
+* David, Eigen et al. Restoring An Image Taken Through a Window Covered with Dirt or Rain. (2013 ICCV)
+* Image Decomposition paper][code][web]
 
-* Using the shape characteristics of rain to identify and remove rain from video (S+SSPR2008), Brewer et al [PDF]
+* Kang, Liwei et al. Automatic Single-Image-Based Rain Streaks Removal via Image Decomposition. (2012 TIP)
+## 2.2 Video Based Deraining
+### 2019
+* D3R-Net [paper][code][web]
+* Yang, Wenhan et al. D3R-Net: Dynamic Routing Residue Recurrent Network for Video Rain Removal. (2019 TIP)
+### 2018
+* MSCSC [paper][code] [web][video]
 
-* The application of histogram on rain detection in video (JCIS2008), Zhao et al [PDF]
+* Li, Minghan et al. Video Rain Streak Removal By Multiscale ConvolutionalSparse Coding. (2018 CVPR)
+* CNN Framework [paper][code][web Chen] [web Chau]
 
-* Rain or snow detection in image sequences through use of a histogram of orientation of streaks (IJCV2011), Bossu et al [PDF]
+* Chen, Jie et al. Robust Video Content Alignment and Compensation for Rain Removal in a CNN Framework. (2018 CVPR)
+* Chen, Jie et al. Robust Video Content Alignment and Compensation for Clear Vision Through the Rain [paper][code][web](tips: I guess this is the extended journal version)
+* Erase or Fill [paper][code][web Liu] [web Yang]
 
-* A probabilistic approach for detection and removal of rain from videos (IETE JR2011), Tripathi et al [PDF]
+* Liu, Jiaying et al. Erase or Fill? Deep Joint Recurrent Rain Removal and Reconstruction in Videos. (2018 CVPR)
+### 2017
+* MoG [paper] [code][web]
 
-* Video post processing: low latency spatiotemporal approach for detection and removal of rain (IET IP2012), Tripathi et al [PDF]
+* Wei, Wei et al. Should We Encode Rain Streaks in Video as Deterministic or Stochastic? (2017 ICCV)
+* FastDeRain [paper][code]
 
-* Removal of rain from videos: a review (SIVP2014), Tripathi et al [PDF]
+* Jiang, Taixiang et al. A novel tensor-based video rain streaks removal approach via utilizing discriminatively intrinsic priors. (2017 CVPR)
+* Matrix Decomposition [paper][code][web]
 
-* Stereo video deraining and desnowing based on spatiotemporal frame warping (ICIP2014), Kim et al [PDF]
+* Ren, Weilong et al. Video Desnowing and Deraining Based on Matrix Decomposition. (2017 CVPR)
+### before 2017
+* Adherent Raindrop Modeling [paper][code][web]
 
-### Frequency Domain
+* You, Shaodi et al. Adherent raindrop modeling, detectionand removal in video. (2016 TPAMI)
+* Low-rank Matrix Completion [paper][code][web]
 
-* Spatio-temporal frequency analysis for removing rain and snow from videos (PACV2007), Barnum et al [Project] [PDF]
+* Kim, JH et al. Video deraining and desnowing using temporal correlation and low-rank matrix completion. (2015 TIP)
+* Utilizing Local Phase Information [paper][code][web]
 
-* Analysis of rain and snow in frequency space (IJCV2010), Barnum et al [Project] [PDF]
-* Low Rank and Sparsity
-
-* A generalized low-rank appearance model for spatio-temporally correlated rain streaks (ICCV2013), Chen et al [PDF]
-
-* A rain pixel recovery algorithm for videos with highly dynamic scenes (TIP2013), Chen et al [PDF]
-
-* Video deraining and desnowing using temporal correlation and low-rank matrix completion (TIP2015), Kim et al [PDF] [Code]
-
-* Adherent raindrop modeling, detection and removal in video (TPAMI2016), You et al. [Project] [PDF]
+* Santhaseelan et al. Utilizing local phase information to remove rain from video. (2015 IJCV)
