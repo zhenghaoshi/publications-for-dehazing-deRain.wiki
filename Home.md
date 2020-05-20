@@ -1,5 +1,51 @@
-# Single Image Deraining Methods
-# Filter based methods
+# 1 Dehazing Research
+## 1.1 Datasets
+* KITTI [paper][dataset]
+* RESIDE [paper][dataset]
+* SceneNet [paper][dataset]
+* I-HAZE [paper][dataset]
+* O-HAZE [paper][dataset]
+* D-HAZY [paper][dataset]
+* Middlebury [paper][dataset]
+* NYU Depth Dataset V2 [paper][dataset]
+## 3.2 Papers
+### 2020
+* Sourya et al, Fast Deep Multi-patch Hierarchical Network for Nonhomogeneous Image Dehazing [paper][code]
+* Dong et al, Multi-Scale Boosted Dehazing Network with Dense Feature Fusion. (CVPR) [paper][code]
+* Li et al, Learning to Dehaze From Realistic Scene with A Fast Physics Based Dehazing Network. [paper][code]
+* Shao et al, Domain Adaptation for Image Dehazing. (CVPR) [paper][code][web]
+* Wu et al, Accurate Transmission Estimation for Removing Haze and Noise from a Single Image. (TIP) [paper][code]
+* Ren et al, Single Image Dehazing via Multi-Scale Convolutional Neural Networks with Holistic Edges. (IJCV) [paper][code]
+* Dong et al, FD-GAN: Generative Adversarial Networks with Fusion-discriminator for Single Image Dehazing. [paper][code]
+* Qin et al, FFA-Net: Feature Fusion Attention Network for Single Image Dehazing. (AAAI) [paper][code]
+### 2019
+* Wu et al, Learning Interleaved Cascade of Shrinkage Fields for Joint Image Dehazing and Denoising. (TIP) [paper][code]
+* Li et al, Semi-Supervised Image Dehazing. (TIP) [paper][code]
+* Li et al, Benchmarking Single Image Dehazing and Beyond. (TIP) [paper][code][web]
+* Pei et al, Classification-driven Single Image Dehazing. [paper][code]
+* Liu et al, GridDehazeNet: Attention-Based Multi-Scale Network for Image Dehazing. (ICCV) [paper][code]
+* Li et al, Joint haze image synthesis and dehazing with mmd-vae losses. [paper][code]
+* Peter et al, Feature Forwarding for Efficient Single Image Dehazing. [paper][code]
+* Shu et al, Variational Regularized Transmission Refinement for Image Dehazing. [paper][code]
+* Liu et al, End-to-End Single Image Fog Removal using Enhanced Cycle Consistent Adversarial Networks. [paper][code]
+* Chen et al, Gated Context Aggregation Network for Image Dehazing and Deraining. (WACV) [paper][code]
+* Ren et al, Deep Video Dehazing with Semantic Segmentation. (TIP) [paper][code]
+* 2018
+* Ren et al, Gated Fusion Network for Single Image Dehazing. (CVPR) [paper][code][web]
+* Zhang et al, FEED-Net: Fully End-To-End Dehazing. (ICME) [paper][code]
+* Zhang et al, Densely Connected Pyramid Dehazing Network. (CVPR) [paper][code]
+* Yang et al, Towards Perceptual Image Dehazing by Physics-based Disentanglement and Adversarial Training. (AAAI) [paper][code]
+* Deniz et al, Cycle-Dehaze: Enhanced CycleGAN for Single Image Dehazing. (CVPRW) [paper][code]
+### Before
+* Ren et al, An All-in-One Network for Dehazing and Beyond. (ICCV) [paper][code][web]
+* Zhu et al, Single Image Dehazing via Multi-Scale Convolutional Neural Networks. (ECCV) [paper][code][web]
+* Cai et al, DehazeNet: An end-to-end system for single image haze removal. (TIP) [paper][code][web]
+* Ren et al, A fast single image haze removal algorithm using color attenuation prior. (TIP) [paper][code]
+* He et al, Single Image Haze Removal Using Dark Channel Prior. (CVPR) [paper][code]
+
+# DeRain Research
+## Single Image Deraining Methods
+### Filter based methods
 
 * Guided image filtering (ECCV2010), He et al. [Project] [PDF] [Code]
 
@@ -13,7 +59,7 @@
 
 * Single image rain and snow removal via guided L0 smoothing filter (Multimedia Tools and Application2016), Ding et al. [PDF]
 
-# Prior based methods
+### Prior based methods
 
 * Automatic single-image-based rain streaks removal via image decomposition (TIP2012), Kang et al [PDF] [Code]
 
@@ -43,7 +89,7 @@
 
 * Single image deraining via decorrelating the rain streaks and background scene in gradient domain (PR2018)， Du et al [PDF]
 
-# Deep Learning
+###  Deep Learning
 
 * Restoring an image taken through a window covered with dirt or rain (ICCV2013), Eigen et al. [Project] [PDF] [Code]
 
@@ -92,8 +138,8 @@
 
 * Semi-supervised transfer learning for image rain removal (CVPR2019), Wei et al [PDF] [Code]
 
-# Video Deraining Methods
-## Time Domain
+## Video Deraining Methods
+### Time Domain
 
 * Detection and removal of rain from videos (CVPR2004), Garg et al [Project][PDF]
 
@@ -115,7 +161,7 @@
 
 * Stereo video deraining and desnowing based on spatiotemporal frame warping (ICIP2014), Kim et al [PDF]
 
-## Frequency Domain
+### Frequency Domain
 
 * Spatio-temporal frequency analysis for removing rain and snow from videos (PACV2007), Barnum et al [Project] [PDF]
 
@@ -142,7 +188,7 @@
 
 * Fastderain: A novel video rain streak removal method using directional gradient priors (TIP2019), Jiang et al [PDF] [Code]
 
-* ## Deep Learning
+###  Deep Learning
 
 * Robust video content alignment and compensation for rain removal in a cnn framework (CVPR2018), Chen et al [PDF] [Code]
 
