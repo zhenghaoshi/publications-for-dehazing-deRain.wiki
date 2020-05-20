@@ -1,5 +1,5 @@
-Single Image Deraining Methods
-Filter based methods
+# # Single Image Deraining Methods
+# # Filter based methods
 
 Guided image filtering (ECCV2010), He et al. [Project] [PDF] [Code]
 Removing rain and snow in a single image using guided filter (CSAE2012), Xu et al. [PDF]
