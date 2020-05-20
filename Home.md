@@ -8,7 +8,7 @@
 * D-HAZY [paper][dataset]
 * Middlebury [paper][dataset]
 * NYU Depth Dataset V2 [paper][dataset]
-## 3.2 Papers
+## 2.2 Papers
 ### 2020
 * Sourya et al, Fast Deep Multi-patch Hierarchical Network for Nonhomogeneous Image Dehazing [paper][code]
 * Dong et al, Multi-Scale Boosted Dehazing Network with Dense Feature Fusion. (CVPR) [paper][code]
