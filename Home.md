@@ -70,81 +70,36 @@
 * Real-world Paired Rain Dataset [[paper](https://arxiv.org/pdf/1904.01538.pdf)][[data](https://stevewongv.github.io/derain-project.html)] (2019 CVPR)
 ## 2.1.2 Papers
 ### 2020
-
 * Du, Yingjun etc. Conditional Variational Image Deraining. (2020 TIP) [[paper](https://arxiv.org/pdf/2004.11373.pdf)][[code](https://github.com/Yingjun-Du/VID)]
-
 * Jiang Kui et al. Multi-Scale Progressive Fusion Network for Single Image Deraining. (2020 CVPR) [[paper](https://arxiv.org/pdf/2003.10985.pdf)][[code](https://github.com/kuihua/MSPFN)]
-
 * Cong Wang et al. Physical Model Guided Deep Image Deraining. (2020 ICME) [[paper](https://arxiv.org/pdf/2003.13242.pdf)][[code](https://supercong94.wixsite.com/supercong94)]
-
 * Yang, Youzhao et al. RDDAN: A Residual Dense Dilated Aggregated Network for Single Image Deraining. (2020 ICME) [paper][[code](https://github.com/nnUyi/RDDAN)][[web](https://github.com/nnUyi)]
-
 * Ran, Wu; Yang, Youzhao et al. Single Image Rain Removal Boosting via Directional Gradient. (2020 ICME) [paper][[code](https://github.com/nnUyi/DiG-CoM)][[web](https://github.com/nnUyi)]
-
 * Xu, Jun et al. Variational Image Deraining. (2020 WACV) [[paper](http://openaccess.thecvf.com/content_WACV_2020/papers/Du_Variational_Image_Deraining_WACV_2020_paper.pdf)][code]
-
 * Rajeev Yasarla et al. Confidence Measure Guided Single Image De-Raining. (2020 TIP) [[paper](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9007569)][code]
 ### 2019
 * Yang, Wenhan et al. Single Image Deraining: From Model-Based to Data-Driven and Beyond. (2019 TPAMI) [[paper](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9096521)][code]
-
 * Yang, Wenhan et al. Scale-Free Single Image Deraining Via VisibilityEnhanced Recurrent Wavelet Learning. (2019 TIP) [[paper](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8610325)][code]
-
 * Wei, Yanyan et al. A Coarse-to-Fine Multi-stream Hybrid Deraining Network for Single Image Deraining. (2019 ICDM) [[paper](https://arxiv.org/ftp/arxiv/papers/1908/1908.10521.pdf)][code]
-
 * Wang, Hong et al. A Survey on Rain Removal from Video and Single Image. (2019 Arxiv) [[paper](https://arxiv.org/pdf/1909.08326.pdf)][[code](https://github.com/hongwang01/Video-and-Single-Image-Deraining)]
-
 * Wang, Guoqing et al. ERL-Net: Entangled Representation Learning for Single Image De-Raining. (2019 ICCV) [[paper](http://openaccess.thecvf.com/content_ICCV_2019/papers/Wang_ERL-Net_Entangled_Representation_Learning_for_Single_Image_De-Raining_ICCV_2019_paper.pdf)][[code](https://github.com/RobinCSIRO/ERL-Net-for-Single-Image-Deraining)]
 
-* ReHEN [paper][code][web]
-* Yang, Youzhao et al. Single Image Deraining via Recurrent Hierarchy and Enhancement Network. (2019 ACM'MM)
-* DTDN [paper][code][web]
+* Yang, Youzhao et al. Single Image Deraining via Recurrent Hierarchy and Enhancement Network. (2019 ACM'MM) [[paper](https://dl.acm.org/doi/10.1145/3343031.3351149#URLTOKEN#)][[code](https://github.com/nnUyi/ReHEN)]
+* Wang, Zheng et al. DTDN: Dual-task De-raining Network. (2019 ACM'MM) [[paper](https://dl.acm.org/doi/pdf/10.1145/3343031.3350945)][code]
 
-* Wang, Zheng et al. DTDN: Dual-task De-raining Network. (2019 ACM'MM)
-* GraNet [paper][code][web]
-
-* Yu, Weijiang et al. Gradual Network for Single Image De-raining. (2019 ACM'MM)
-* AMPE-Net [paper][code][web]
-
-* Wang, Yinglong et al. An Effective Two-Branch Model-Based Deep Network for Single Image Deraining. (2019 Arxiv)
-* ReMAEN [paper][code][web]
-
-* Yang, Youzhao el al. Single Image Deraining using a Recurrent Multi-scale Aggregation and Enhancement Network. (2019 ICME)
-* Rain Wiper [paper][code][web]
-
-* Liang, Xiwen et al. Rain Wiper: An Incremental Randomly Wired Network for Single Image Deraining. (2019 PG)
-* Dual-ResNet [paper][code][web]
-
-* Liu, Xing et al. Dual Residual Networks Leveraging the Potential of Paired Operations for Image Restoration. (2019 CVPR)
-* Heavy Rain Image Restoration [paper][code][dataset][web]
-
-* Li, Ruoteng et al. Heavy Rain Image Restoration: Integrating Physics Model and Conditional Adversarial Learning. (2019 CVPR)
-* SPANet [paper][code][web][dataset]
-
-* Wang, Tianyu et al. Spatial Attentive Single-Image Deraining with a High Quality Real Rain Dataset. (2019 CVPR)
-* Comprehensive Benchmark Analysis [paper][code][dataset]
-
-* Li, Siyuan et al. Single Image Deraining: A Comprehensive Benchmark Analysis. (2019 CVPR)
-* DAF-Net [paper][code][web]
-
-* Hu, Xiaowei et al. Depth-attentional Features for Single-image Rain Removal. (2019 CVPR)
-* Semi-supervised Transfer Learning [paper][code][web]
-
-* Wei, Wei et al. Semi-supervised Transfer Learning for Image Rain Removal. (2019 CVPR)
-* PReNet [paper][code][web]
-
-* Ren, Dongwei et al. Progressive Image Deraining Networks: A Better and Simpler Baseline. (2019 CVPR)
-* UMRL-using-Cycle-Spinning [paper][code][web]
-
-* Rajeev Yasarla et al. Uncertainty Guided Multi-Scale Residual Learning-using a Cycle Spinning CNN for Single Image De-Raining. (2019 CVPR)
-* RR-GAN [paper][code][web]
-
-* Zhu, Hongyuan et al. RR-GAN: Single Image Rain Removal Without Paired Information. (2019 AAAI)
-* LPNet [paper][code][web]
-
-* Fu, Xueyang et al. Lightweight Pyramid Networks for Image Deraining. (2019 TNNLS)
-* Morphological Networks [paper][code][web]
-
-* Mondal et al. Morphological Networks for Image De-raining. (2019 Arxiv)
+* Yu, Weijiang et al. Gradual Network for Single Image De-raining. (2019 ACM'MM) [[paper](https://dl.acm.org/doi/pdf/10.1145/3343031.3350883)][code]
+* Wang, Yinglong et al. An Effective Two-Branch Model-Based Deep Network for Single Image Deraining. (2019 Arxiv) [[paper](https://arxiv.org/pdf/1905.05404.pdf)][code]
+* Yang, Youzhao el al. Single Image Deraining using a Recurrent Multi-scale Aggregation and Enhancement Network. (2019 ICME) [[paper](https://github.com/nnUyi/ReMAEN/tree/master/paper)][[code](https://github.com/nnUyi/ReMAEN)]
+* Liu, Xing et al. Dual Residual Networks Leveraging the Potential of Paired Operations for Image Restoration. (2019 CVPR) [[paper](https://arxiv.org/pdf/1903.08817v1.pdf)][[code](https://github.com/liu-vis/DualResidualNetworks)]
+* Li, Ruoteng et al. Heavy Rain Image Restoration: Integrating Physics Model and Conditional Adversarial Learning. (2019 CVPR) [[paper](http://export.arxiv.org/pdf/1904.05050)][[code](https://github.com/liruoteng/HeavyRainRemoval)]
+* Wang, Tianyu et al. Spatial Attentive Single-Image Deraining with a High Quality Real Rain Dataset. (2019 CVPR) [[paper](https://arxiv.org/pdf/1904.01538.pdf)][[code](https://github.com/stevewongv/SPANet)][dataset]
+* Li, Siyuan et al. Single Image Deraining: A Comprehensive Benchmark Analysis. (2019 CVPR)  [[paper](https://arxiv.org/pdf/1903.08558.pdf)][[code](https://github.com/lsy17096535/Single-Image-Deraining)][[dataset](https://github.com/lsy17096535/Single-Image-Deraining)]
+* Hu, Xiaowei et al. Depth-attentional Features for Single-image Rain Removal. (2019 CVPR) [[paper](http://openaccess.thecvf.com/content_CVPR_2019/papers/Hu_Depth-Attentional_Features_for_Single-Image_Rain_Removal_CVPR_2019_paper.pdf)][[code](https://github.com/xw-hu/DAF-Net)]
+* Wei, Wei et al. Semi-supervised Transfer Learning for Image Rain Removal. (2019 CVPR)  [[paper](https://arxiv.org/pdf/1807.11078.pdf)][[code](https://github.com/wwzjer/Semi-supervised-IRR)]
+* Ren, Dongwei et al. Progressive Image Deraining Networks: A Better and Simpler Baseline. (2019 CVPR) [[paper](https://arxiv.org/pdf/1901.09221.pdf)][[code](https://github.com/csdwren/PReNet)]
+* Rajeev Yasarla et al. Uncertainty Guided Multi-Scale Residual Learning-using a Cycle Spinning CNN for Single Image De-Raining. (2019 CVPR)  [[paper](http://openaccess.thecvf.com/content_CVPR_2019/papers/Yasarla_Uncertainty_Guided_Multi-Scale_Residual_Learning-Using_a_Cycle_Spinning_CNN_for_CVPR_2019_paper.pdf)][[code](https://github.com/rajeevyasarla/UMRL--using-Cycle-Spinning)]
+* Zhu, Hongyuan et al. RR-GAN: Single Image Rain Removal Without Paired Information. (2019 AAAI) [[paper](http://vijaychan.github.io/Publications/2019_derain.pdf)][code]
+* Fu, Xueyang et al. Lightweight Pyramid Networks for Image Deraining. (2019 TNNLS) [[paper](https://arxiv.org/pdf/1805.06173.pdf)][[code](https://xueyangfu.github.io/projects/LPNet.html)]
 ### 2018
 * QS Priors [paper][code][web]
 
