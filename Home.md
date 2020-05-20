@@ -70,44 +70,30 @@
 * Real-world Paired Rain Dataset [[paper](https://arxiv.org/pdf/1904.01538.pdf)][[data](https://stevewongv.github.io/derain-project.html)] (2019 CVPR)
 ## 2.1.2 Papers
 ### 2020
-* CVID [[paper](https://arxiv.org/pdf/2004.11373.pdf)][[code](https://github.com/Yingjun-Du/VID)]
 
-* Du, Yingjun etc. Conditional Variational Image Deraining. (2020 TIP)
+* Du, Yingjun etc. Conditional Variational Image Deraining. (2020 TIP) [[paper](https://arxiv.org/pdf/2004.11373.pdf)][[code](https://github.com/Yingjun-Du/VID)]
 
-* MSPFN [[paper](https://arxiv.org/pdf/2003.10985.pdf)][[code](https://github.com/kuihua/MSPFN)]
-* Jiang Kui et al. Multi-Scale Progressive Fusion Network for Single Image Deraining. (2020 CVPR)
+* Jiang Kui et al. Multi-Scale Progressive Fusion Network for Single Image Deraining. (2020 CVPR) [[paper](https://arxiv.org/pdf/2003.10985.pdf)][[code](https://github.com/kuihua/MSPFN)]
 
-* Physical Model Guided ID [[paper](https://arxiv.org/pdf/2003.13242.pdf)][[code](https://supercong94.wixsite.com/supercong94)]
-* Cong Wang et al. Physical Model Guided Deep Image Deraining. (2020 ICME)
+* Cong Wang et al. Physical Model Guided Deep Image Deraining. (2020 ICME) [[paper](https://arxiv.org/pdf/2003.13242.pdf)][[code](https://supercong94.wixsite.com/supercong94)]
 
-* RDDAN [paper][[code](https://github.com/nnUyi/RDDAN)][[web](https://github.com/nnUyi)]
+* Yang, Youzhao et al. RDDAN: A Residual Dense Dilated Aggregated Network for Single Image Deraining. (2020 ICME) [paper][[code](https://github.com/nnUyi/RDDAN)][[web](https://github.com/nnUyi)]
 
-* Yang, Youzhao et al. RDDAN: A Residual Dense Dilated Aggregated Network for Single Image Deraining. (2020 ICME)
-* DiG-CoM [paper][[code](https://github.com/nnUyi/DiG-CoM)][[web](https://github.com/nnUyi)]
+* Ran, Wu; Yang, Youzhao et al. Single Image Rain Removal Boosting via Directional Gradient. (2020 ICME) [paper][[code](https://github.com/nnUyi/DiG-CoM)][[web](https://github.com/nnUyi)]
 
-* Ran, Wu; Yang, Youzhao et al. Single Image Rain Removal Boosting via Directional Gradient. (2020 ICME)
-* VID [[paper](http://openaccess.thecvf.com/content_WACV_2020/papers/Du_Variational_Image_Deraining_WACV_2020_paper.pdf)][code]
+* Xu, Jun et al. Variational Image Deraining. (2020 WACV) [[paper](http://openaccess.thecvf.com/content_WACV_2020/papers/Du_Variational_Image_Deraining_WACV_2020_paper.pdf)][code]
 
-* Xu, Jun et al. Variational Image Deraining. (2020 WACV)
-* CMGD [[paper](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9007569)][code]
-
-* Rajeev Yasarla et al. Confidence Measure Guided Single Image De-Raining. (2020 TIP)
+* Rajeev Yasarla et al. Confidence Measure Guided Single Image De-Raining. (2020 TIP) [[paper](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9007569)][code]
 ### 2019
-* Survey [[paper](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9096521)][code]
+* Yang, Wenhan et al. Single Image Deraining: From Model-Based to Data-Driven and Beyond. (2019 TPAMI) [[paper](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=9096521)][code]
 
-* Yang, Wenhan et al. Single Image Deraining: From Model-Based to Data-Driven and Beyond. (2019 TPAMI)
-* RWL [[paper](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8610325)][code]
+* Yang, Wenhan et al. Scale-Free Single Image Deraining Via VisibilityEnhanced Recurrent Wavelet Learning. (2019 TIP) [[paper](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8610325)][code]
 
-* Yang, Wenhan et al. Scale-Free Single Image Deraining Via VisibilityEnhanced Recurrent Wavelet Learning. (2019 TIP)
-* DPRDN [[paper](https://arxiv.org/ftp/arxiv/papers/1908/1908.10521.pdf)][code]
+* Wei, Yanyan et al. A Coarse-to-Fine Multi-stream Hybrid Deraining Network for Single Image Deraining. (2019 ICDM) [[paper](https://arxiv.org/ftp/arxiv/papers/1908/1908.10521.pdf)][code]
 
-* Wei, Yanyan et al. A Coarse-to-Fine Multi-stream Hybrid Deraining Network for Single Image Deraining. (2019 ICDM)
-* Survey [[paper](https://arxiv.org/pdf/1909.08326.pdf)][[code](https://github.com/hongwang01/Video-and-Single-Image-Deraining)]
+* Wang, Hong et al. A Survey on Rain Removal from Video and Single Image. (2019 Arxiv) [[paper](https://arxiv.org/pdf/1909.08326.pdf)][[code](https://github.com/hongwang01/Video-and-Single-Image-Deraining)]
 
-* Wang, Hong et al. A Survey on Rain Removal from Video and Single Image. (2019 Arxiv)
-
-* ERL-Net [[paper](http://openaccess.thecvf.com/content_ICCV_2019/papers/Wang_ERL-Net_Entangled_Representation_Learning_for_Single_Image_De-Raining_ICCV_2019_paper.pdf)][[code](https://github.com/RobinCSIRO/ERL-Net-for-Single-Image-Deraining)]
-* Wang, Guoqing et al. ERL-Net: Entangled Representation Learning for Single Image De-Raining. (2019 ICCV)
+* Wang, Guoqing et al. ERL-Net: Entangled Representation Learning for Single Image De-Raining. (2019 ICCV) [[paper](http://openaccess.thecvf.com/content_ICCV_2019/papers/Wang_ERL-Net_Entangled_Representation_Learning_for_Single_Image_De-Raining_ICCV_2019_paper.pdf)][[code](https://github.com/RobinCSIRO/ERL-Net-for-Single-Image-Deraining)]
 
 * ReHEN [paper][code][web]
 * Yang, Youzhao et al. Single Image Deraining via Recurrent Hierarchy and Enhancement Network. (2019 ACM'MM)
