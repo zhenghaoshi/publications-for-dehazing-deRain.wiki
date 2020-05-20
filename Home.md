@@ -1,13 +1,20 @@
+# Image Quality Metrics
+* PSNR (Peak Signal-to-Noise Ratio) [[paper](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=4550695)] [[matlab code](https://www.mathworks.com/help/images/ref/psnr.html)] [[python code](https://github.com/aizvorski/video-quality)]
+* SSIM (Structural Similarity) [[paper](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=1284395)] [[matlab code](http://www.cns.nyu.edu/~lcv/ssim/ssim_index.m)] [[python code](https://github.com/aizvorski/video-quality/blob/master/ssim.py)]
+* VIF (Visual Quality) [[paper](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=1576816)] [[code](https://sse.tongji.edu.cn/linzhang/IQA/Evalution_VIF/eva-VIF.htm)]
+* FSIM (Feature Similarity) [[paper](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=5705575)] [[code](https://sse.tongji.edu.cn/linzhang/IQA/FSIM/FSIM.htm)]
+* NIQE (Naturalness Image Quality Evaluator) [[paper](http://live.ece.utexas.edu/research/Quality/niqe_spl.pdf)][[matlab code](http://live.ece.utexas.edu/research/Quality/index_algorithms.htm)][[python code](https://github.com/aizvorski/video-quality/blob/master/niqe.py)]
+
 # 1 Dehazing Research
 ## 1.1 Datasets
-* KITTI [[paper](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=4550695&tag=1)][dataset]
-* RESIDE [paper][dataset]
-* SceneNet [paper][dataset]
-* I-HAZE [paper][dataset]
-* O-HAZE [paper][dataset]
-* D-HAZY [paper][dataset]
-* Middlebury [paper][dataset]
-* NYU Depth Dataset V2 [paper][dataset]
+* KITTI [[paper](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=4550695&tag=1)][[data](http://www.cvlibs.net/datasets/kitti/eval_depth_all.php)]
+* RESIDE [[paper](https://arxiv.org/pdf/1712.04143.pdf)][[dataset](https://sites.google.com/view/reside-dehaze-datasets)]
+* SceneNet [paper][[dataset](https://robotvault.bitbucket.io/scenenet-rgbd.html)]
+* I-HAZE [[paper](https://data.vision.ee.ethz.ch/cvl/ntire18//o-haze/O-HAZE.pdf)][[dataset](https://data.vision.ee.ethz.ch/cvl/ntire18//i-haze/)]
+* O-HAZE [[paper](https://data.vision.ee.ethz.ch/cvl/ntire18//o-haze/O-HAZE.pdf)][[dataset](https://data.vision.ee.ethz.ch/cvl/ntire18//o-haze/)]
+* D-HAZY [[paper](https://www.meo.etc.upt.ro/AncutiProjectPages/D_Hazzy_ICIP2016/D_HAZY_ICIP2016.pdf)][[dataset](https://www.researchgate.net/publication/307516141_D-HAZY_A_dataset_to_evaluate_quantitatively_dehazing_algorithms)]
+* Middlebury [[paper](https://skylight.middlebury.edu/~schar/papers/datasets-gcpr2014.pdf)][[dataset](http://vision.middlebury.edu/stereo/data/scenes2014/)]
+* NYU Depth Dataset V2 [[paper](https://cs.nyu.edu/~silberman/papers/indoor_seg_support.pdf)][[dataset](https://cs.nyu.edu/~silberman/datasets/nyu_depth_v2.html)]
 ## 1.2 Papers
 ### 2020
 * Sourya et al, Fast Deep Multi-patch Hierarchical Network for Nonhomogeneous Image Dehazing [paper][code]
